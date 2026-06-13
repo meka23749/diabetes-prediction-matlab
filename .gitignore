@@ -1,0 +1,7 @@
+﻿*.asv
+*.autosave
+*.mat
+*.fig
+.DS_Store
+Thumbs.db
+data/trained_model.mat
